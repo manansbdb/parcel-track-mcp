@@ -1,0 +1,55 @@
+{
+  "name": "parcel-track-mcp-server",
+  "version": "1.0.0",
+  "description": "Unified parcel tracking MCP server for Europe, South America, and global couriers, with email tracking-code extraction and a local watchlist.",
+  "type": "module",
+  "license": "MIT",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "parcel-track-mcp-server": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "parcel",
+    "tracking",
+    "correios",
+    "an-post",
+    "email",
+    "europe",
+    "south-america"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/manansbdb/parcel-track-mcp.git"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "express": "^5.2.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^22.19.3",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.4"
+  }
+}
