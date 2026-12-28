@@ -117,6 +117,20 @@ Fluxo típico ao ler a caixa de entrada:
 
 Resources: `parcel://carriers`, `parcel://watchlist/active`, `parcel://status`.
 
+## Legal notice / Aviso legal
+
+**English.** This is an independent open-source project. It is **not affiliated with, endorsed by, or sponsored by** An Post, DPD, GLS, Fastway, Royal Mail, Evri, CTT, Correos, La Poste, Colissimo, PostNL, bpost, Deutsche Post, DHL, UPS, FedEx, TNT, USPS, Correios, Jadlog, Loggi, Mercado Livre / Mercado Envios, Cainiao, AliExpress, 17TRACK, Ship24, AfterShip, TrackingMore, or any other carrier, merchant, or aggregator mentioned. All trademarks belong to their respective owners.
+
+Optional live tracking is **BYOK** (bring your own key). If you set `TRACK17_API_KEY`, `SHIP24_API_KEY`, `AFTERSHIP_API_KEY`, or `TRACKINGMORE_API_KEY`, you use that aggregator under **its** terms of service.
+
+The default mode is **local-first** and intended to be **GDPR & LGPD friendly**: email content is parsed locally in memory and is never uploaded to third parties. Only tracking numbers are sent when you explicitly configure an aggregator key. See [SECURITY.md](SECURITY.md).
+
+**Português.** Este é um projeto open-source independente. **Não é afiliado, endossado nem patrocinado** por An Post, DPD, GLS, Fastway, Royal Mail, Evri, CTT, Correos, La Poste, Colissimo, PostNL, bpost, Deutsche Post, DHL, UPS, FedEx, TNT, USPS, Correios, Jadlog, Loggi, Mercado Livre / Mercado Envios, Cainiao, AliExpress, 17TRACK, Ship24, AfterShip, TrackingMore ou qualquer outra transportadora, loja ou agregador citado. Todas as marcas pertencem aos seus respectivos donos.
+
+O rastreio ao vivo opcional é **BYOK** (traga sua própria chave). Se você definir `TRACK17_API_KEY`, `SHIP24_API_KEY`, `AFTERSHIP_API_KEY` ou `TRACKINGMORE_API_KEY`, o uso segue os **termos de serviço** desse provedor.
+
+O modo padrão é **local-first** e pensado para ser **compatível com GDPR e LGPD**: o conteúdo do e-mail é lido localmente em memória e nunca é enviado a terceiros. Só o código de rastreio é enviado quando você configura explicitamente uma chave de agregador. Veja [SECURITY.md](SECURITY.md).
+
 ## Development
 
 ```bash
@@ -127,12 +141,16 @@ npm test
 
 Requires Node.js 18+. TypeScript is compiled in strict mode.
 
+Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md).
+
 ## SUPPORT
 
 If this project saves you time, donations are welcome:
 
 **BTC:** `bc1q0qfnlnxyum9u45stzxe0a7jnhtj4j0usfkqdjw`
 
+Se este projeto for útil, doações são bem-vindas no mesmo endereço BTC acima.
+
 ## License
 
-MIT. See [LICENSE](LICENSE).
+MIT. See [LICENSE](LICENSE). Copyright (c) 2026 manansbdb.

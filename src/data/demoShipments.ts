@@ -85,7 +85,7 @@ export const DEMO_SHIPMENT_SEEDS: Array<Omit<Shipment, "created_at" | "updated_a
       event("2026-12-16T10:00:00.000Z", "Leipzig", "DE", "info_received", "Shipment information received"),
       event("2026-12-17T21:30:00.000Z", "East Midlands", "GB", "in_transit", "Processed at DHL hub"),
       event("2026-12-18T08:12:00.000Z", "Dublin", "IE", "out_for_delivery", "Courier out for delivery"),
-      event("2026-12-18T13:48:00.000Z", "Dublin", "IE", "delivered", "Delivered - signed by M. CARVALHO"),
+      event("2026-12-18T13:48:00.000Z", "Dublin", "IE", "delivered", "Delivered - signed by A. EXAMPLE"),
     ],
     eta: "2026-12-18",
     official_url: buildOfficialUrl("dhl_express", "1234567890"),
@@ -122,6 +122,6 @@ export const DEMO_PROGRESS_EVENTS: Record<string, TrackingEvent> = {
     "Dublin",
     "IE",
     "delivered",
-    "Delivered - signed by M. CARVALHO",
+    "Delivered - signed by A. EXAMPLE",
   ),
 };

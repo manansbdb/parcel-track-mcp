@@ -44,7 +44,7 @@ describe("email extractor", () => {
     const result = extractFromEmail({
       subject: "Invoice",
       from: "billing@example.com",
-      body: "Phone +353 21 555 0199. Date 2026-12-22. Total €129.99. Eircode T12 ABCD. CEP 01310-100. No tracking code is included.",
+      body: "Phone +353 21 555 0199. Date 2026-12-22. Total €129.99. Eircode A00 FAKE. CEP 00000-000. No tracking code is included.",
     });
     expect(result.tracking_numbers).toHaveLength(0);
   });

@@ -13,7 +13,9 @@
     "dist",
     "assets",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "SECURITY.md",
+    "CONTRIBUTING.md"
   ],
   "engines": {
     "node": ">=18"
@@ -39,6 +41,10 @@
   "repository": {
     "type": "git",
     "url": "https://github.com/manansbdb/parcel-track-mcp.git"
+  },
+  "homepage": "https://github.com/manansbdb/parcel-track-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/manansbdb/parcel-track-mcp/issues"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.3",
