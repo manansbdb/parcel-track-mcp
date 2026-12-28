@@ -1,0 +1,11 @@
+export const SERVER_NAME = "parcel-track-mcp-server";
+export const SERVER_VERSION = "1.0.0";
+export const CHARACTER_LIMIT = 25_000;
+export const HTTP_TIMEOUT_MS = 30_000;
+export const HTTP_MAX_RETRIES = 3;
+export const HTTP_INITIAL_DELAY_MS = 400;
+export const HTTP_MAX_DELAY_MS = 4_000;
+export const DEFAULT_PAGE_SIZE = 20;
+export const MAX_PAGE_SIZE = 100;
+export const WATCHLIST_FILENAME = "watchlist.json";
+export const DEFAULT_DATA_DIR_NAME = ".parcel-track";
