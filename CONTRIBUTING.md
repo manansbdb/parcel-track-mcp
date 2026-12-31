@@ -12,7 +12,7 @@ npm run build
 npm test
 ```
 
-Use Node.js 18 or newer. Keep TypeScript `strict` and avoid `any`.
+Use Node.js 20 or newer for development and tests. The published server still supports Node.js 18+. Keep TypeScript `strict` and avoid `any`.
 
 ## Adding a carrier
 

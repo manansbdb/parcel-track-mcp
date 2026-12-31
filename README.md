@@ -139,7 +139,7 @@ npm run build
 npm test
 ```
 
-Requires Node.js 18+. TypeScript is compiled in strict mode.
+The server requires Node.js 18+. Development and tests require Node.js 20+. TypeScript is compiled in strict mode.
 
 Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md).
 
