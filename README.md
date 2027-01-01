@@ -3,12 +3,12 @@
 </p>
 
 <p align="center">
-  <img alt="MIT License" src="https://img.shields.io/badge/license-MIT-green.svg" />
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-strict-3178C6.svg" />
-  <img alt="MCP" src="https://img.shields.io/badge/MCP-server-6E56CF.svg" />
-  <img alt="Europe South America Global" src="https://img.shields.io/badge/coverage-Europe%20%2B%20South%20America%20%2B%20Global-0E7490.svg" />
-  <img alt="Email Auto-Extract" src="https://img.shields.io/badge/email-auto--extract-D97706.svg" />
-  <img alt="CI" src="https://github.com/manansbdb/parcel-track-mcp/actions/workflows/ci.yml/badge.svg" />
+  <img alt="MIT License" src="https://img.shields.io/badge/license-MIT-green?style=for-the-badge" />
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-strict-3178C6?style=for-the-badge" />
+  <img alt="MCP" src="https://img.shields.io/badge/MCP-server-6E56CF?style=for-the-badge" />
+  <img alt="Europe South America Global" src="https://img.shields.io/badge/coverage-Europe%20%2B%20South%20America%20%2B%20Global-0E7490?style=for-the-badge" />
+  <img alt="Email Auto-Extract" src="https://img.shields.io/badge/email-auto--extract-D97706?style=for-the-badge" />
+  <img alt="CI" src="https://img.shields.io/github/actions/workflow/status/manansbdb/parcel-track-mcp/ci.yml?branch=main&label=CI&style=for-the-badge" />
 </p>
 
 # parcel-track-mcp-server
