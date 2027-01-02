@@ -25,6 +25,8 @@ Servidor MCP de rastreio unificado para Europa, América do Sul e transportadora
 
 ```mermaid
 flowchart LR
+  accTitle: parcel-track-mcp data flow
+  accDescr: Tracking numbers are extracted from email, the carrier is detected, parcels go to a local watchlist and live providers, updates are diffed and sent to the AI assistant.
   Email[Email inbox] --> Extract["parcel_extract_from_email"]
   Extract --> Detect[Carrier detection]
   Detect --> Watchlist[Local watchlist]
@@ -32,6 +34,15 @@ flowchart LR
   Watchlist --> Diff["parcel_check_updates"]
   Track --> Diff
   Diff --> AI[AI assistant]
+
+  classDef input fill:#0ea5e9,stroke:#0369a1,color:#fff
+  classDef core fill:#8b5cf6,stroke:#6d28d9,color:#fff
+  classDef store fill:#f59e0b,stroke:#b45309,color:#111
+  classDef out fill:#22c55e,stroke:#15803d,color:#fff
+  class Email input
+  class Extract,Detect,Diff core
+  class Watchlist,Track store
+  class AI out
 ```
 
 ## Supported carriers / Transportadoras
